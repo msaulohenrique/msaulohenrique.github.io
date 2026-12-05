@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03",
-  "status": "BRK/Saneatins confirmou em comunicado primário de 30/11/2026 a retomada do fornecimento regular desde 28/11. Rodízio cadastrado é histórico. Pressão e continuidade por bairro não aferidas independentemente. Leituras de referência previstas para 01 e 02/12, execução não confirmada; descontos e parcelamentos caso a caso, sem isenção geral confirmada.",
+  "checked_at": "2026-12-05",
+  "status": "BRK anunciou retomada regular desde 28/11/2026; rodízio histórico, pressão e continuidade por bairro não aferidas independentemente. Em 04/12 a Prefeitura solicitou isenção integral das tarifas de 11/10 a 30/11 (51 dias) e créditos automáticos aos consumidores que pagaram, mediante notificação à BRK e representação ao MPTO (Ofício 108/2026). Pedido não equivale a concessão. Leituras de 01 e 02/12 previstas, conclusão não confirmada.",
   "regions": [
     {
       "number": 1,
@@ -43,6 +43,13 @@
     }
   ],
   "notices": [
+    {
+      "date": "04/12/2026",
+      "source": "Prefeitura de Paraíso — Fernanda Menta (fonte primária)",
+      "title": "Prefeitura pede isenção integral das tarifas e restituição automática",
+      "description": "Notificação administrativa à BRK e representação ao MPTO, Ofício 108/2026, solicitam cancelamento das tarifas de 11/10 a 30/11 e créditos automáticos nas próximas faturas para quem pagou. Pedido formal, sem confirmação de deferimento ou implementação.",
+      "url": "https://paraiso.to.gov.br/prefeitura-de-paraiso-notifica-brk-e-aciona-ministerio-publico-pela-isencao-total-das-tarifas-de-agua-durante-crise-hidrica/"
+    },
     {
       "date": "30/11/2026",
       "source": "BRK/Saneatins — comunicado oficial",
