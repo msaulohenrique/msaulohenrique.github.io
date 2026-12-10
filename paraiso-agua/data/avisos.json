@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08",
-  "status": "BRK anunciou retomada regular desde 28/11/2026; rodízio histórico, pressão e continuidade por bairro não aferidas independentemente. Em 04/12 a Prefeitura solicitou isenção integral das tarifas de 11/10 a 30/11 (51 dias) e créditos automáticos aos consumidores que pagaram, mediante notificação à BRK e representação ao MPTO (Ofício 108/2026). Pedido não equivale a concessão. Leituras de 01 e 02/12 previstas, conclusão não confirmada.",
+  "checked_at": "2026-12-10",
+  "status": "BRK anunciou retomada regular desde 28/11/2026; rodízio histórico, pressão e continuidade por bairro não aferidas independentemente. Em 04/12 a Prefeitura solicitou isenção integral das tarifas de 11/10 a 30/11 (51 dias) e créditos automáticos aos consumidores que pagaram, mediante notificação à BRK e representação ao MPTO (Ofício 108/2026). Pedido não equivale a concessão. Leituras de 01 e 02/12 previstas, conclusão não confirmada. Em 08/12 a CPI da BRK realizou reunião de trabalho, sem conclusão anunciada.",
   "regions": [
     {
       "number": 1,
@@ -43,6 +43,13 @@
     }
   ],
   "notices": [
+    {
+      "date": "08/12/2026",
+      "source": "Câmara Municipal de Paraíso — Ellen Cristinne (fonte primária)",
+      "title": "CPI da BRK realiza reunião de trabalho",
+      "description": "Comissão realizou reunião em 08/12 para organizar e prosseguir a investigação sobre a crise, possíveis irregularidades contratuais e ambientais e responsabilidades. Prazo inicial de 120 dias, prorrogável. Não constitui conclusão da CPI nem decisão sobre isenção.",
+      "url": "https://www.paraisodotocantins.to.leg.br/cpi-da-brk-realiza-reuniao-de-trabalho-para-dar-continuidade-as-investigacoes-sobre-abastecimento-de-agua-em-paraiso/"
+    },
     {
       "date": "04/12/2026",
       "source": "Prefeitura de Paraíso — Fernanda Menta (fonte primária)",
