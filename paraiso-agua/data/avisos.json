@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-18",
-  "status": "BRK anunciou retomada regular desde 28/11/2026; rodízio histórico, pressão e continuidade por bairro não aferidas independentemente. Em 04/12 a Prefeitura solicitou isenção integral das tarifas de 11/10 a 30/11 (51 dias) e créditos automáticos aos consumidores que pagaram, mediante notificação à BRK e representação ao MPTO (Ofício 108/2026). Pedido não equivale a concessão. Leituras de 01 e 02/12 previstas, conclusão não confirmada. Em 08/12 a CPI da BRK realizou reunião de trabalho, sem conclusão anunciada.",
+  "status": "A BRK anunciou retomada do abastecimento regular desde 28/11/2026. Pressão e continuidade por bairro não foram aferidas independentemente. A ATR determinou a suspensão temporária das cobranças de outubro e novembro para unidades afetadas; a decisão definitiva sobre o período ainda está pendente.",
   "regions": [
     {
       "number": 1,
@@ -43,6 +43,13 @@
     }
   ],
   "notices": [
+    {
+      "date": "16/12/2026",
+      "source": "ATR · Diário Oficial do Tocantins nº 7.204, págs. 132–134",
+      "title": "ATR suspende cobrança de outubro e novembro para imóveis afetados",
+      "description": "A Resolução ATR nº 15/2026 suspende o faturamento e a cobrança de água e esgoto de outubro e novembro para unidades abastecidas pela ETA 001 atingidas pela intermitência. Não é cancelamento definitivo. Setor Universitário, Santana e Santa Luzia ficam fora enquanto houver comprovação de fornecimento contínuo. Para as unidades afetadas, dezembro segue pelo consumo medido a partir da leitura de referência, sem cobrança mínima enquanto vigorar a regra. Valores pagos a maior só serão compensados ou restituídos conforme a decisão final da ATR.",
+      "url": "https://doe.to.gov.br/diario/5851/download#page=132"
+    },
     {
       "date": "14/12/2026",
       "source": "Jornal Primeira Página — Clarissa Fernandes (fonte jornalística secundária)",
