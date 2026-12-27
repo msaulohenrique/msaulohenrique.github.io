@@ -88,7 +88,7 @@ gems:
   - jekyll-admin
   - jemoji
 
-exclude:            [vendor]
+exclude:            [vendor, paraiso-agua]
 lang: pt_BR
 months:
     - Janeiro
